@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vishal Kewat | Portfolio</title>
+<meta name="claude:search" content="Minimal personal portfolio website for Vishal Kewat, a second-year B.Tech CSE student at CDGI. Shows an about section, skills in C and web development, and three student projects. Clean single-page layout with light and dark themes, similar to a developer resume page.">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#fafaf8; --fg:#1b1b1b; --muted:#6b6b66; --line:#e4e4de; --card:#ffffff; --accent:#2f5d50;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#121413; --fg:#ececE6; --muted:#9a9a92; --line:#2a2d2b; --card:#181b1a; --accent:#7fc4ae;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#121413; --fg:#ececE6; --muted:#9a9a92; --line:#2a2d2b; --card:#181b1a; --accent:#7fc4ae;
+}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--bg);color:var(--fg);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  line-height:1.65;
+}
+.wrap{max-width:680px;margin:0 auto;padding:0 22px}
+nav{padding:28px 0;display:flex;justify-content:space-between;align-items:center;font-size:.95rem}
+nav .logo{font-weight:700;letter-spacing:-.01em}
+nav a{color:var(--muted);text-decoration:none;margin-left:18px}
+nav a:hover{color:var(--accent)}
+header.hero{padding:70px 0 50px}
+.hero small{color:var(--accent);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.78rem}
+.hero h1{font-size:clamp(2.2rem,7vw,3.2rem);line-height:1.1;margin:10px 0 16px;letter-spacing:-.03em}
+.hero p{color:var(--muted);font-size:1.1rem;max-width:520px;margin:0 0 26px}
+.btn{display:inline-block;padding:10px 20px;border:1px solid var(--fg);border-radius:999px;color:var(--fg);text-decoration:none;font-size:.95rem;margin-right:8px}
+.btn.fill{background:var(--fg);color:var(--bg)}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.btn.fill:hover{background:var(--accent);color:var(--bg)}
+section{padding:46px 0;border-top:1px solid var(--line)}
+h2{font-size:.8rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:0 0 22px;font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.tags li{border:1px solid var(--line);background:var(--card);padding:5px 14px;border-radius:999px;font-size:.9rem}
+.project{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:16px}
+.project h3{margin:0 0 6px;font-size:1.1rem}
+.project p{margin:0 0 12px;color:var(--muted);font-size:.97rem}
+.project .stack{font-size:.82rem;color:var(--accent);font-weight:600}
+.project a{color:var(--fg);font-size:.9rem;margin-left:12px}
+footer{padding:40px 0 50px;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}
+footer a{color:var(--fg)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav>
+  <span class="logo">VK.</span>
+  <div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+</nav>
+
+<header class="hero">
+  <small>B.Tech CSE &middot; 2nd Year</small>
+  <h1>Hi, I’m Vishal Kewat.</h1>
+  <p>I build small, clean things with C and the web. Currently learning, shipping, and getting better every semester.</p>
+  <a class="btn fill" href="#projects">View projects</a>
+  <a class="btn" href="#contact">Get in touch</a>
+</header>
+
+<section id="about">
+  <h2>About</h2>
+  <p>I’m a second-year Computer Science Engineering student at Chameli Devi Group of Institutions (CDGI), Indore. I enjoy turning ideas into working programs, starting from C fundamentals and growing into web development. I’m looking for internships and projects where I can learn from real code.</p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <ul class="tags">
+    <li>C</li><li>HTML</li><li>CSS</li><li>Problem solving</li><li>Git &amp; GitHub</li><li>VS Code</li>
+  </ul>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <article class="project">
+    <h3>Student Record Manager</h3>
+    <p>A console app in C to add, search, update and delete student records using structures and file handling.</p>
+    <span class="stack">C &middot; File Handling &middot; Structures</span>
+    <a href="#">Code &rarr;</a>
+  </article>
+
+  <article class="project">
+    <h3>Local Sports League Manager</h3>
+    <p>A simple web page layout for managing local tournaments: fixtures, teams and a points table in a clean responsive design.</p>
+    <span class="stack">HTML &middot; CSS</span>
+    <a href="#">Code &rarr;</a>
+  </article>
+
+  <article class="project">
+    <h3>Health Centre Info Page</h3>
+    <p>A responsive front-end concept for a primary health centre showing services, timings and doctor availability.</p>
+    <span class="stack">HTML &middot; CSS &middot; Responsive Design</span>
+    <a href="#">Code &rarr;</a>
+  </article>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Open to internships, collaborations and good conversations about code.</p>
+  <a class="btn fill" href="mailto:your-email@example.com">Email me</a>
+  <a class="btn" href="https://github.com/" >GitHub</a>
+  <a class="btn" href="https://www.linkedin.com/">LinkedIn</a>
+</section>
+
+<footer>
+  &copy; 2026 Vishal Kewat &middot; CDGI, Indore
+</footer>
+
+</div>
+</body>
+</html>
